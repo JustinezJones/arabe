@@ -1,0 +1,33 @@
+:root {
+  /* Colors */
+  --color-primary:    #1B3D6E;
+  --color-secondary:  #C9943A;
+  --color-accent:     #4A6741;
+  --color-bg:         #F5EFE0;
+  --color-surface:    #6B3F2A;
+  --color-text:       #1C1C1C;
+  --color-gold-light: #E8C97A;
+  --color-cream:      #FAF5EC;
+  --color-muted:      #8A7A6A;
+
+  /* Typography */
+  --font-ui:     'Rubik', sans-serif;
+  --font-arabic: 'Cairo Play', sans-serif;
+  --font-head:   'Tajawal', sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 12px rgba(27,61,110,0.10);
+  --shadow-lift: 0 6px 24px rgba(27,61,110,0.18);
+}
