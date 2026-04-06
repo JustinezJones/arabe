@@ -1,0 +1,20 @@
+.flashcards { max-width: 600px; margin: 0 auto; }
+.fc-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-lg); }
+.fc-count { color: var(--color-muted); font-size: 0.9rem; }
+
+.fc-card { text-align: center; padding: var(--space-xl); min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-md); cursor: pointer; transition: transform 0.15s; }
+.fc-card:hover { transform: translateY(-2px); }
+.fc-card.back { cursor: default; }
+
+.fc-arabic { font-size: 4rem; line-height: 1.4; color: var(--color-primary); }
+.fc-spanish { font-size: 1.4rem; font-weight: 600; color: var(--color-surface); }
+.fc-tap-hint { font-size: 0.85rem; color: var(--color-muted); margin-top: var(--space-sm); }
+.fc-audio { margin-top: var(--space-sm); }
+
+.fc-rating { margin-top: var(--space-lg); width: 100%; }
+.fc-rating p { color: var(--color-muted); font-size: 0.9rem; margin-bottom: var(--space-md); }
+.rating-btns { display: flex; gap: var(--space-md); justify-content: center; }
+.rating-btn { flex: 1; max-width: 120px; }
+.rating-0 { background: #c0392b; color: white; }
+.rating-3 { background: var(--color-secondary); color: white; }
+.rating-5 { background: var(--color-accent); color: white; }

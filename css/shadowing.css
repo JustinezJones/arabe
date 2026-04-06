@@ -1,0 +1,16 @@
+.shadowing h1 { margin-bottom: var(--space-sm); }
+.shadow-source h3 { margin-bottom: var(--space-md); }
+.source-options { display: flex; flex-direction: column; gap: var(--space-sm); }
+.source-btn { justify-content: flex-start; gap: var(--space-md); }
+
+.shadow-stage { max-width: 640px; margin: var(--space-lg) auto; text-align: center; }
+.shadow-progress { color: var(--color-muted); font-size: 0.85rem; margin-bottom: var(--space-md); }
+.shadow-phrase { font-size: 3rem; margin: var(--space-lg) 0 var(--space-sm); }
+.shadow-translation { color: var(--color-muted); margin-bottom: var(--space-xl); }
+
+.shadow-controls { display: grid; grid-template-columns: 1fr 1px 1fr; gap: var(--space-lg); align-items: start; }
+.shadow-col { display: flex; flex-direction: column; gap: var(--space-sm); align-items: center; }
+.shadow-col h4 { color: var(--color-primary); font-family: var(--font-head); }
+.shadow-divider { background: var(--color-secondary); opacity: 0.3; }
+
+.shadow-nav { display: flex; justify-content: space-between; margin-top: var(--space-xl); }
