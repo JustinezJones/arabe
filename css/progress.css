@@ -1,0 +1,15 @@
+.progress-view h1 { margin-bottom: var(--space-sm); }
+.milestone-path { display: flex; flex-direction: column; gap: 0; margin: var(--space-xl) 0; }
+.milestone { display: flex; gap: var(--space-lg); align-items: flex-start; }
+.milestone-node { width: 40px; height: 40px; border-radius: 50%; background: rgba(27,61,110,0.1); border: 2px solid var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--color-primary); flex-shrink: 0; }
+.milestone.done .milestone-node { background: var(--color-accent); border-color: var(--color-accent); color: white; }
+.milestone-connector { width: 2px; height: 40px; background: var(--color-primary); opacity: 0.2; margin-left: 19px; }
+.milestone-label-ar { font-family: var(--font-arabic); font-size: 1.1rem; direction: rtl; }
+.milestone-label-es { font-weight: 600; color: var(--color-primary); }
+.milestone-desc { color: var(--color-muted); font-size: 0.85rem; margin-top: 2px; padding-bottom: var(--space-md); }
+
+.stats-detail { margin-top: var(--space-xl); }
+.stats-detail h3 { margin-bottom: var(--space-md); }
+.stat-rows { display: flex; flex-direction: column; gap: var(--space-sm); }
+.stat-row { display: flex; justify-content: space-between; padding: var(--space-sm) 0; border-bottom: 1px solid rgba(27,61,110,0.08); }
+.stat-row:last-child { border-bottom: none; }

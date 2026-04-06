@@ -1,1 +1,12 @@
-// App bootstrap — wired in Task 10
+document.addEventListener('DOMContentLoaded', () => {
+  checkStreak();
+  renderNav();
+  renderDashboard();
+  renderBlitz();
+  renderFlashcards();
+  renderLessons();
+  renderShadowing();
+  renderImmersion();
+  renderProgress();
+  navigate('dashboard');
+});

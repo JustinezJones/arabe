@@ -1,0 +1,16 @@
+.immersion h1 { margin-bottom: var(--space-sm); }
+.weekly-topic { margin-bottom: var(--space-xl); }
+.weekly-topic h2 { margin-bottom: var(--space-sm); }
+.topic-name { margin: var(--space-md) 0; }
+.topic-prompt { color: var(--color-muted); margin-bottom: var(--space-md); }
+.topic-vocab { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.vocab-chip { background: rgba(201,148,58,0.15); border-radius: 99px; padding: 4px 12px; font-size: 0.85rem; }
+
+.content-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap: var(--space-lg); margin-top: var(--space-md); }
+.content-card { display: flex; flex-direction: column; gap: var(--space-sm); }
+.content-type { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--color-muted); }
+.content-title { font-size: 1.2rem; direction: rtl; }
+.content-title-es { color: var(--color-surface); font-weight: 600; }
+.cultural-note { background: rgba(74,103,65,0.08); border-left: 3px solid var(--color-accent); padding: var(--space-sm) var(--space-md); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.85rem; color: var(--color-muted); }
+.cultural-icon { margin-right: 6px; }
+.content-vocab { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
