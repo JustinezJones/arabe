@@ -22,7 +22,11 @@ function loadState() {
 }
 
 function saveState(state) {
-  localStorage.setItem(STATE_KEY, JSON.stringify(state));
+  try {
+    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+  } catch (e) {
+    console.error('Arabe: could not save state', e);
+  }
 }
 
 function updateState(patch) {
@@ -37,7 +41,9 @@ function checkStreak() {
   const today = new Date().toDateString();
   const last = s.lastStudyDate;
   if (last === today) return s;
-  const yesterday = new Date(Date.now() - 86400000).toDateString();
+  const prev = new Date();
+  prev.setDate(prev.getDate() - 1);
+  const yesterday = prev.toDateString();
   const streak = last === yesterday ? s.streak + 1 : 1;
   if (!s.dayStart) return updateState({ streak, lastStudyDate: today, dayStart: new Date().toISOString() });
   return updateState({ streak, lastStudyDate: today });
