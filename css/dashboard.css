@@ -1,0 +1,31 @@
+.dashboard-header { text-align: center; padding: var(--space-lg) 0; }
+.dashboard-header h1 { font-family: var(--font-arabic); font-size: 2.5rem; color: var(--color-primary); direction: rtl; }
+.subtitle { color: var(--color-muted); margin-top: var(--space-sm); }
+
+.stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-md); margin-bottom: var(--space-lg); }
+.stat-card { background: var(--color-cream); border-radius: var(--radius-md); padding: var(--space-md); text-align: center; box-shadow: var(--shadow-card); }
+.stat-value { font-size: 1.8rem; font-weight: 700; color: var(--color-primary); font-family: var(--font-head); }
+.stat-label { font-size: 0.8rem; color: var(--color-muted); margin-top: 4px; }
+.phase-card .stat-value { font-size: 1.2rem; }
+
+.mission-card { margin-bottom: var(--space-lg); }
+.mission-card h2 { color: var(--color-primary); margin-bottom: var(--space-sm); }
+.mission-list { list-style: none; display: flex; flex-direction: column; gap: var(--space-md); }
+.mission-item { display: flex; align-items: center; gap: var(--space-md); }
+.mission-check { font-size: 1.2rem; color: var(--color-secondary); min-width: 24px; }
+.mission-title { font-weight: 600; }
+.mission-desc { font-size: 0.85rem; color: var(--color-muted); }
+.mission-btn { margin-left: auto; white-space: nowrap; }
+.mission-time { margin-top: var(--space-md); color: var(--color-muted); font-size: 0.85rem; text-align: right; }
+
+.phase-progress { margin-top: var(--space-lg); }
+.phase-progress h3 { margin-bottom: var(--space-md); }
+.progress-bar-wrap { height: 12px; background: rgba(27,61,110,0.12); border-radius: 99px; overflow: hidden; direction: rtl; }
+.progress-bar-fill { height: 100%; background: linear-gradient(to left, var(--color-secondary), var(--color-primary)); border-radius: 99px; transition: width 0.6s ease; }
+.progress-label { font-size: 0.85rem; color: var(--color-muted); margin-top: var(--space-sm); }
+
+@media (max-width: 600px) {
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .mission-item { flex-wrap: wrap; }
+  .mission-btn { width: 100%; }
+}

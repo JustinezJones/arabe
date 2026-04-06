@@ -1,0 +1,40 @@
+.blitz h1 { font-family: var(--font-arabic); font-size: 2rem; direction: rtl; text-align: center; }
+
+.blitz-tabs { display: flex; gap: var(--space-sm); margin-top: var(--space-md); justify-content: center; }
+.tab { padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-md); border: 2px solid var(--color-primary); background: transparent; color: var(--color-primary); cursor: pointer; font-family: var(--font-ui); font-weight: 500; }
+.tab.active { background: var(--color-primary); color: white; }
+
+.family-selector { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin: var(--space-lg) 0; }
+.family-btn { padding: 6px 14px; border-radius: var(--radius-sm); border: 1px solid var(--color-secondary); background: transparent; color: var(--color-surface); cursor: pointer; font-size: 0.85rem; }
+.family-btn.active { background: var(--color-secondary); color: white; border-color: var(--color-secondary); }
+
+.letter-stage { display: flex; flex-direction: column; gap: var(--space-lg); }
+
+.letter-card { text-align: center; padding: var(--space-xl); }
+.letter-display { font-size: 6rem; color: var(--color-primary); margin-bottom: var(--space-md); display: block; }
+.letter-name { font-size: 1.4rem; font-weight: 700; font-family: var(--font-head); color: var(--color-primary); }
+.letter-desc { color: var(--color-muted); margin: var(--space-sm) 0 var(--space-lg); }
+
+.forms-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: var(--space-md); }
+.form-card { text-align: center; padding: var(--space-lg); }
+.form-position { font-size: 0.75rem; text-transform: uppercase; color: var(--color-muted); margin-bottom: var(--space-sm); letter-spacing: 1px; }
+
+.family-context { padding: var(--space-lg); }
+.family-letters { display: flex; gap: var(--space-lg); justify-content: center; margin: var(--space-md) 0; }
+.family-letter { display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; padding: var(--space-sm); border-radius: var(--radius-sm); }
+.family-letter:hover { background: rgba(201,148,58,0.1); }
+.family-letter.current { background: rgba(201,148,58,0.2); border-bottom: 2px solid var(--color-secondary); }
+.letter-name-small { font-size: 0.75rem; color: var(--color-muted); }
+.family-hint { font-size: 0.85rem; color: var(--color-muted); }
+
+.letter-nav { display: flex; justify-content: space-between; align-items: center; }
+
+#trace-canvas { border: 2px solid var(--color-secondary); border-radius: var(--radius-md); background: white; display: block; margin: var(--space-lg) auto; touch-action: none; max-width: 100%; }
+.trace-controls { display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap; }
+
+.quiz-progress { text-align: right; color: var(--color-muted); margin-bottom: var(--space-md); }
+.quiz-question { text-align: center; padding: var(--space-xl); }
+.quiz-question p { font-size: 1.1rem; margin-bottom: var(--space-lg); }
+.quiz-options { display: grid; grid-template-columns: repeat(2,1fr); gap: var(--space-lg); max-width: 400px; margin: 0 auto; }
+.quiz-option { font-size: 3rem; padding: var(--space-lg); cursor: pointer; transition: transform 0.1s; font-family: var(--font-arabic); }
+.quiz-option:hover { transform: scale(1.05); background: rgba(27,61,110,0.08); }
