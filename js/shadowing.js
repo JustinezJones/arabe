@@ -72,7 +72,7 @@ function playOriginal() {
   const lesson = LESSONS.find(l => l.segments.some(s => s.id === shadowSegments[shadowIdx]?.id));
   if (!lesson) return;
   if (shadowAudio) shadowAudio.pause();
-  shadowAudio = new Audio(lesson.audio);
+  shadowAudio = createAudioElement(lesson.audio);
   const seg = shadowSegments[shadowIdx];
   shadowAudio.currentTime = seg.start;
   shadowAudio.play();
@@ -118,5 +118,6 @@ function toggleRecord() {
 function playUser() {
   if (!userBlob) return;
   const url = URL.createObjectURL(userBlob);
-  new Audio(url).play();
+  const el = createAudioElement(url);
+  el.play().catch(err => console.warn('playUser blocked:', err));
 }

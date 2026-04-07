@@ -28,7 +28,7 @@ function openLesson(lessonId) {
   if (!currentLesson) return;
 
   if (lessonAudio) { lessonAudio.pause(); lessonAudio = null; }
-  lessonAudio = new Audio(currentLesson.audio);
+  lessonAudio = createAudioElement(currentLesson.audio);
 
   const player = document.getElementById('lesson-player');
   player.style.display = 'block';

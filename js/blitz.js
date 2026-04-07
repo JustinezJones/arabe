@@ -153,8 +153,7 @@ function markLetterLearned(letterId) {
 }
 
 function playLetterAudio(letterId) {
-  const audio = new Audio(`audio/letters/${letterId}.mp3`);
-  audio.play().catch(() => console.log('Audio not available yet'));
+  playAudio(`audio/letters/${letterId}.mp3`);
 }
 
 let isDrawing = false;

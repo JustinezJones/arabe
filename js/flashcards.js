@@ -114,6 +114,5 @@ function rateCard(wordId, quality) {
 }
 
 function playWordAudio(wordId) {
-  const audio = new Audio(`audio/words/${wordId}.mp3`);
-  audio.play().catch(() => {});
+  playAudio(`audio/words/${wordId}.mp3`);
 }
